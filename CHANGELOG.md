@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- Add the Heading component with semantic headings and linkable anchor IDs.
+
 ## 0.3.0
 
 - Switch the Puck peer dependency and component imports to `@puckeditor/core`.

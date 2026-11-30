@@ -24,6 +24,7 @@ npm install react react-dom next @puckeditor/core
 - **Space**: Flexible spacing component with responsive controls
 - **Image**: Image component.
 - **Accordion**: Collapsible accordion with multiple variants
+- **Heading**: Semantic headings with linkable anchor IDs
 
 ## 📖 Usage
 
@@ -55,7 +56,7 @@ export default function EditorPage() {
 ### Using Individual Components
 ```typescript
 import type { Config } from "@puckeditor/core";
-import { Editor, Space, Image, Accordion } from "@vasttrader/puck-config";
+import { Editor, Space, Image, Accordion, Heading } from "@vasttrader/puck-config";
 
 export const puckConfig: Config = {
   categories: {
@@ -77,6 +78,7 @@ export const puckConfig: Config = {
     Image,
     Space,
     Accordion,
+    Heading,
   },
 };
 
