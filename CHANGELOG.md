@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.2
+
+- Add the Text component.
+
 ## 0.3.1
 
 - Add the Heading component with semantic headings and linkable anchor IDs.
