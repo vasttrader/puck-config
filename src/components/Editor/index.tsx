@@ -20,9 +20,8 @@ export const Editor = {
                 menubar: false,
                 statusbar: false,
                 branding: false,
-                plugins: "link lists table advlist",
-                toolbar:
-                  "fontsize bold italic | alignleft aligncenter alignright alignjustify | bullist numlist link table",
+                plugins: "lists table advlist",
+                toolbar: "fontsize bold italic align bullist numlist table",
                 toolbar_mode: "wrap",
               }}
               initialValue={value}

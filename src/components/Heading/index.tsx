@@ -7,7 +7,7 @@ export type HeadingProps = {
   size: "xxxl" | "xxl" | "xl" | "l" | "m" | "s" | "xs";
 };
 
-export const Heading = {
+export const Heading: ComponentConfig<HeadingProps> = {
   label: "Heading",
   fields: {
     text: {
@@ -105,4 +105,4 @@ export const Heading = {
       </Tag>
     );
   },
-} satisfies ComponentConfig<HeadingProps>;
+};
